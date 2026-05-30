@@ -194,3 +194,7 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 ## ⚠️ Disclaimer
 
 This tool is for **informational and educational purposes only**. It does not provide financial advice. Always verify prices on official DEX interfaces before making any trades. Token data accuracy depends on The Graph subgraph indexing.
+
+## Changelog
+
+- v1.0.0: Initial release with core features
